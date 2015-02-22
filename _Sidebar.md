@@ -5,7 +5,7 @@
     - [.extend()](http://github.com/mmod/nodakwaeri/wiki/nk#extending-objects-andor-arrays)
     - [.each()](http://github.com/mmod/nodakwaeri/wiki/nk#iterating-variables)
     - [.hash()](http://github.com/mmod/nodakwaeri/wiki/nk#cryptography-via-sjcl)
-  - **[Utilizing the nk toolset](http://github.com/mmod/nodakwaer/wiki/nk#boot-strapped)**
+  - **[Utilizing the nk toolset](http://github.com/mmod/nodakwaeri/wiki/nk#boot-strapped)**
   - **[Development and Contributions](http://github.com/mmod/nodakwaeri/wiki/nk#development)**
 * [Getting Started with nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql)
   * Installation
