@@ -1,10 +1,11 @@
 - **[Getting Started with nk](http://github.com/mmod/nodakwaeri/wiki/nk)**
-  * [Installation](http://github.com/mmod/nodakwaeri/wiki/nk#installation)
-  * [Usage](http://github.com/mmod/nodakwaeri/wiki/nk#usage)
-    * Utilizing the nk toolset
-    * Configuring the nk framework
-    * Templating with nk
-    * Developing for nk
+  - **[Installation](http://github.com/mmod/nodakwaeri/wiki/nk#installation)**
+  - **[Usage](http://github.com/mmod/nodakwaeri/wiki/nk#usage)**
+    - [.type](http://github.com/mmod/nodakwaeri/wiki/nk#checking-the-type-of-a-variable)
+    - [.extend](http://github.com/mmod/nodakwaeri/wiki/nk#extending-objects-andor-arrays)
+    - [.each](http://github.com/mmod/nodakwaeri/wiki/nk#iterating-variables)
+  - **[Utilizing the nk toolset](http://github.com/mmod/nodakwaer/wiki/nk#boot-strapped)**
+  - **[Development and Contributions](http://github.com/mmod/nodakwaeri/wiki/nk#development)**
 * [Getting Started with nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql)
   * Installation
     * Installing nk-mysql on Linux
