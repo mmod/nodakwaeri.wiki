@@ -9,6 +9,6 @@ We'll use the nodakwaeri wiki as the central source of documentation for the ini
 App | link
 ----|-----
 nodakwaeri(nk) | [Documentation](http://www.github.com/mmod/nodakwaeri/wiki/nk)
-nodamysql(nk-mysql) | [Documentation](http://www.github.com/mmod/nodamysql/wiki)
-nk-mvc | [Documentation](http://github.com/mmod/nk-mvc/wiki)
-nk-xrm | [Documentation](http://github.com/mmod/nk-xrm/wiki)
+nodamysql(nk-mysql) | [Documentation](http://www.github.com/mmod/nodakwaeri/wiki/nk-mysql)
+nk-mvc | [Documentation](http://github.com/mmod/nodakwaeri/wiki/nk-mvc)
+nk-xrm | [Documentation](http://github.com/mmod/nodakwaeri/wiki/nk-xrm)
