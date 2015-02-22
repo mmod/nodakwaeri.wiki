@@ -1,4 +1,4 @@
-* Getting Started with nk
+* [Getting Started with nk](http://github.com/mmod/nodakwaeri/wiki/nk)
   * Installation
     * Installing nk on Linux
     * Installing nk on Windows
@@ -7,7 +7,7 @@
     * Configuring the nk framework
     * Templating with nk
     * Developing for nk
-* Getting started with nk-mysql
+* [Getting Started with nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql)
   * Installation
     * Installing nk-mysql on Linux
     * Installing nk-mysql on Windows
@@ -15,7 +15,7 @@
     * Utilizing the MySQL toolset
     * General Usage
     * Developing for nk-mysql
-* Getting started with nk-mvc
+* [Getting Started with nk-mvc](http://github.com/mmod/nodakwaeri/wiki/nk-mvc)
   * Installation
     * Setup and Configuration
   * Usage
@@ -24,5 +24,11 @@
     * Understanding Views
     * Understanding Models
     * The Kwaeri Layout (Klay)
+* [Getting Started with nk-xrm](http://github.com/mmod/nodakwaeri/wiki/nk-xrm)
+  * Installation
+    * Setup and Configuration
+  * Usage
+    * Expanding upon the nk-mvc framework
+    * The extension system
 * License
-* Development
+* Development & Contributions
