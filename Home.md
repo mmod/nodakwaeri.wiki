@@ -8,6 +8,7 @@ We'll use the nodakwaeri wiki as the central source of documentation for the ini
 
 App | link
 ----|-----
-nodakwaeri(nk) | [Documentation](http://www.github.com/mmod/nodakwaeri/wiki/nk) &#124; [Windows](http://www.github.com/mmod/nodakwaeri/wiki) | [Linux](http://www.github.com/mmod/nodakwaeri/wiki) &#124; [Windows](http://www.github.com/mmod/nodakwaeri/wiki) | [Linux](http://www.github.com/mmod/nodakwaeri/wiki) &#124; [Windows](http://www.github.com/mmod/nodakwaeri/wiki)
-Usage | [Linux](http://www.github.com/mmod/wiki/nodakwaeri/wiki) &#124; [Windows](http://www.github.com/mmod/nodakwaeri/wiki) | [Linux](http://www.github.com/mmod/nodakwaeri/wiki) &#124; [Windows](http://www.github.com/mmod/nodakwaeri/wiki) | [Linux](http://www.github.com/mmod/nodakwaeri/wiki) &#124; [Windows](http://www.github.com/mmod/nodakwaeri/wiki)
-License | [Apache v2.0](http://github.com/mmod/nodakwaeri/blob/master/LICENSE) | [Apache v2.0](http://github.com/mmod/nodamysql/blob/master/LICENSE) | [Apache v2.0](http://github.com/mmod/nk-mvc/blob/master/LICENSE)
+nodakwaeri(nk) | [Documentation](http://www.github.com/mmod/nodakwaeri/wiki/nk)
+nodamysql(nk-mysql) | [Documentation](http://www.github.com/mmod/nodamysql/wiki)
+nk-mvc | [Documentation](http://github.com/mmod/nk-mvc/wiki)
+nk-xrm | [Documentation](http://github.com/mmod/nk-xrm/wiki)
