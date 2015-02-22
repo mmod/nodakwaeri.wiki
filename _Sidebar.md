@@ -1,8 +1,6 @@
-* [Getting Started with nk](http://github.com/mmod/nodakwaeri/wiki/nk)
-  * [Installation](http://github.com/mmod/nodakwaeri/wiki/nk###Iterating_variables)
-    * Installing nk on Linux
-    * Installing nk on Windows
-  * Usage
+- **[Getting Started with nk](http://github.com/mmod/nodakwaeri/wiki/nk)**
+  * [Installation](http://github.com/mmod/nodakwaeri/wiki/nk#installation)
+  * [Usage](http://github.com/mmod/nodakwaeri/wiki/nk#usage)
     * Utilizing the nk toolset
     * Configuring the nk framework
     * Templating with nk
