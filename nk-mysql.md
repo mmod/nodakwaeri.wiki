@@ -10,8 +10,8 @@ nk-mysql is designed to use Prepared Statements - and to allow implicit asynchro
 
 OS | Documentation
 ------|-----
-Linux | [Installing nk-mysql on Linux](http://github.com/mmod/nodakwaeri/wiki/Installing-nodamysql-on-Linux)
-Windows | [Installing nk-mysql on Windows](http://github.com/mmod/nodakwaeri/wiki/Installing-nodamysql-on-Windows)
+Linux | [Installing nk-mysql on Linux](http://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-linux)
+Windows | [Installing nk-mysql on Windows](http://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-windows)
 Mac & SunOS |  Sorry, but I do not own a Mac or run SunOS; Please get in touch with me or submit a pull request if you'd like to help support Mac or SunOS.
 
 ## Usage
