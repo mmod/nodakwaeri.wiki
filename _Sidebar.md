@@ -12,6 +12,9 @@
     - [Installing nk-mysql on Linux](https://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-linux)
     - [Installing nk-mysql on Windows](https://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-windows)
   - **[Usage](https://github.com/mmod/nodakwaeri/wiki/nk-mysql#usage)**
+    - [Prepare the DBO](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#preparing-our-dbo)
+    - [Regular Statements](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#regular-statements-unprepared)
+    - [Prepared Statements](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#prepared-statements)
     * Developing for nk-mysql
 * [Getting Started with nk-mvc](http://github.com/mmod/nodakwaeri/wiki/nk-mvc)
   * Installation
