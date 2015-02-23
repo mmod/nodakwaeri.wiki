@@ -34,6 +34,7 @@
     - [Application config](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#configure-the-application)
   - **[Usage](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#usage)**
     - [Linux](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#on-linuxunix)
+    - [Windows](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#on-windows)
   - **[Digging deeper](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#digging-deeper)**
   - **[Important Considerations](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#important-considerations)**
   - **[MVC Gist](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#the-gist-of-the-framework)**
