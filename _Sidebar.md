@@ -6,7 +6,7 @@
     - [.each()](http://github.com/mmod/nodakwaeri/wiki/nk#iterating-variables)
     - [.hash()](http://github.com/mmod/nodakwaeri/wiki/nk#cryptography-via-sjcl)
   - **[Utilizing the nk toolset](http://github.com/mmod/nodakwaeri/wiki/nk#boot-strapped)**
-  - **[Development and Contributions](http://github.com/mmod/nodakwaeri/wiki/nk#development)**
+  - **[Developing for nk](http://github.com/mmod/nodakwaeri/wiki/nk#development)**
 - **[Getting Started with nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql)**
   - **[Installation](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#installation)**
     - [Installing nk-mysql on Linux](https://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-linux)
@@ -40,6 +40,5 @@
     - [Controllers](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#controllers)
     - [Models](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#models)
     - [Views](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#views)
-  - **[Development](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#development)**
-* License
-* Development & Contributions
+  - **[Developing with nk-xrm](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#development)**
+- **[License](http://github.com/mmod/nodakwaeri/wiki/license)**
