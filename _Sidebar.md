@@ -15,7 +15,9 @@
     - [Prepare the DBO](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#preparing-our-dbo)
     - [Regular Statements](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#regular-statements-unprepared)
     - [Prepared Statements](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#prepared-statements)
-    * Developing for nk-mysql
+  - **[Models](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#models)**
+  - **[Troubleshooting](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#additional-notes--troubleshooting)**
+  - **[Developing for nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#development)**
 * [Getting Started with nk-mvc](http://github.com/mmod/nodakwaeri/wiki/nk-mvc)
   * Installation
     * Setup and Configuration
