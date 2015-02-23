@@ -2,23 +2,23 @@
 
 A mostly simple, yet powerful C++ data integration toolset for nodakwaeri (nk) or other software(s) which would make use of it. 
 
-Licensed under Apache v2.0, nodamysql features the MySQL C++ Connector from Oracle - which is licensed according to the terms provided under the [FOSS License Exception](http://www.mysql.com/about/legal/licensing/foss-exception/) when used with nodakwaeri (nk) or other Free and Open Source Software sporting acceptable license types. 
+Licensed under Apache v2.0, nk-mysql features the MySQL C++ Connector from Oracle - which is licensed according to the terms provided under the [FOSS License Exception](http://www.mysql.com/about/legal/licensing/foss-exception/) when used with nodakwaeri (nk) or other Free and Open Source Software sporting acceptable license types. 
 
-nodamysql (nk-mysql) is designed to use Prepared Statements - and to allow implicit asynchronous usage - in order to help keep your application secure and efficient. 
+nk-mysql is designed to use Prepared Statements - and to allow implicit asynchronous usage - in order to help keep your application secure and efficient. 
 
 ## Installation
 
 OS | Documentation
 ------|-----
-Linux | [Installing nodamysql on Linux](http://github.com/mmod/nodakwaeri/wiki/Installing-nodamysql-on-Linux)
-Windows | [Installing nodamysql on Windows](http://github.com/mmod/nodakwaeri/wiki/Installing-nodamysql-on-Windows)
+Linux | [Installing nk-mysql on Linux](http://github.com/mmod/nodakwaeri/wiki/Installing-nodamysql-on-Linux)
+Windows | [Installing nk-mysql on Windows](http://github.com/mmod/nodakwaeri/wiki/Installing-nodamysql-on-Windows)
 Mac & SunOS |  Sorry, but I do not own a Mac or run SunOS; Please get in touch with me or submit a pull request if you'd like to help support Mac or SunOS.
 
 ## Usage
 
 ### Preparing our DBO
 
-Including nodamysql into your project is relatively simple:
+Including nk-mysql into your project is relatively simple:
 
 ```node
 // Require our type
@@ -27,7 +27,7 @@ var nkmysql = require( 'nk-mysql' ),
 ...
 ```
 
-nodamysql supports the use of models when using prepared statements.  Models help to automate select and insert clause statement creation, and are most commonly used with - and provided by - [nk-mvc](http://github.com/mmod/nk-mvc)'s model system. Models cannot be used with regular statements (unprepared), or with UPDATE, DELETE, CREATE, and advanced SELECT queries when using prepared statements.
+nk-mysql supports the use of models when using prepared statements.  Models help to automate select and insert clause statement creation, and are most commonly used with - and provided by - [nk-mvc](http://github.com/mmod/nk-mvc)'s model system. Models cannot be used with regular statements (unprepared), or with UPDATE, DELETE, CREATE, and advanced SELECT queries when using prepared statements.
 
 ```node
 /*
@@ -36,7 +36,7 @@ If you are opting to use a model, you would define one like the one below.
 Models are not required at all. The purpose of specifying the type and whether 
 a column is a key or required, is to provide necessary information to some 
 advanced tools coming soon, such as the migration and code-first support tools 
-for nodamysql and nk-mvc.
+for nk-mysql and nk-mvc.
 */
 var fakeModel = 
 {
@@ -276,7 +276,7 @@ var records = db.delete( 'tableName' )		// Records contains the number of rows a
 
 ### Models
 
-As you've seen thus far, models are used only to automate <b><i>select</i></b> and <b><i>insert</i></b> clause creation as far as nk-mysql is concerned - and are never required.  They are used a bit more extensively by nodakwaeri, and are planned to be used for more advanced data tools as well.
+As you've seen thus far, models are used only to automate <b><i>select</i></b> and <b><i>insert</i></b> clause creation as far as nk-mysql is concerned - and are never required.  They are used a bit more extensively by nodakwaeri (nk), and are planned to be used for more advanced data tools as well.
 
 ### Additional Notes & Troubleshooting
 
