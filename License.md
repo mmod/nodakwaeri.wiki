@@ -1,0 +1,28 @@
+Copyright 2011-2014 Massively Modified, Inc. <support@mmogp.com>
+
+Licensed under the Apache License, Version 2.0 (the "License");
+you may not use this file except in compliance with the License.
+You may obtain a copy of the License at
+
+http://www.apache.org/licenses/LICENSE-2.0
+
+Unless required by applicable law or agreed to in writing, software
+distributed under the License is distributed on an "AS IS" BASIS,
+WITHOUT WARRANTIES OR CONDITIONS OF ANY KIND, either express or implied.
+See the License for the specific language governing permissions and
+limitations under the License.
+
+
+MySQL Connector C++ is licensed under the FOSS License Exception, and is bound
+by the terms of the above Apache License (Version 2.0).  A copy of the terms of
+the FOSS License Exception can be found via the link supplied within the License
+and Source of the accompanying MySQL Connector C++ Source, or by visiting the 
+following link:
+
+http://www.mysql.com/about/legal/licensing/foss-exception/
+
+
+SJCL is licensed under a multi-clause BSD license.  You may obtain a copy
+of the license at
+
+http://github.com/bitwiseshiftleft/sjcl/blob/master/README/bsd.txt
