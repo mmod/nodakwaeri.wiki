@@ -27,10 +27,11 @@
     * Understanding Views
     * Understanding Models
     * The Kwaeri Layout (Klay)
-* [Getting Started with nk-xrm](http://github.com/mmod/nodakwaeri/wiki/nk-xrm)
-  * Installation
-    * Setup and Configuration
-  * Usage
+- **[Getting Started with nk-xrm](http://github.com/mmod/nodakwaeri/wiki/nk-xrm)**
+  - **[Installation](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#installation)**
+  - **[Configuration](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#configuration)**
+    - [Seed the Database](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#seed-the-database)
+  - Usage
     * Expanding upon the nk-mvc framework
     * The extension system
 * License
