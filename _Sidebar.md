@@ -30,8 +30,11 @@
 - **[Getting Started with nk-xrm](http://github.com/mmod/nodakwaeri/wiki/nk-xrm)**
   - **[Installation](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#installation)**
   - **[Configuration](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#configuration)**
-    - [Seed the Database](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#seed-the-database)
-  - Usage
+    - [Seed the database](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#seed-the-database)
+    - [Application config](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#configure-the-application)
+  - **[Usage](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#usage)
+    - [Linux](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#on-linuxunix)
+    - [Windows](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#on-windows)
     * Expanding upon the nk-mvc framework
     * The extension system
 * License
