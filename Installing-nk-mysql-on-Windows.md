@@ -4,9 +4,9 @@ This documentation is based on Windows 8.1 x86_64.
 
 Installation on Windows is rather straight-forward. Typically I provide pre-compiled binaries for Windows since build tools are not so freely accessible.
 
-* If you'd like to help support other systems please submit a pull request.  I do not own a Mac (not unfortunately :P), do not run SunOS, and will not run x86 32-bit (typically).
+* If you'd like to help support other systems please submit a pull request.  I do not own a Mac nor run SunOS.
 
-<b>Just a note:</b> Building is not difficult what-so-ever.  Yes there may be some pre-requisites but it's really not that bad.
+<b>Just a note:</b> Building is not difficult what-so-ever.  Yes there may be some prerequisites but it's really not that bad.
 
 
 ## Prerequisites
