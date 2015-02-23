@@ -32,10 +32,14 @@
   - **[Configuration](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#configuration)**
     - [Seed the database](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#seed-the-database)
     - [Application config](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#configure-the-application)
-  - **[Usage](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#usage)
+  - **[Usage](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#usage)**
     - [Linux](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#on-linuxunix)
-    - [Windows](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#on-windows)
-    * Expanding upon the nk-mvc framework
-    * The extension system
+  - **[Digging deeper](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#digging-deeper)**
+  - **[Important Considerations](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#important-considerations)**
+  - **[MVC Gist](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#the-gist-of-the-framework)**
+    - [Controllers](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#controllers)
+    - [Models](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#models)
+    - [Views](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#views)
+  - **[Development](http://github.com/mmod/nodakwaeri/wiki/nk-xrm#development)**
 * License
 * Development & Contributions
