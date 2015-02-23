@@ -7,13 +7,11 @@
     - [.hash()](http://github.com/mmod/nodakwaeri/wiki/nk#cryptography-via-sjcl)
   - **[Utilizing the nk toolset](http://github.com/mmod/nodakwaeri/wiki/nk#boot-strapped)**
   - **[Development and Contributions](http://github.com/mmod/nodakwaeri/wiki/nk#development)**
-* [Getting Started with nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql)
-  * Installation
-    * Installing nk-mysql on Linux
-    * Installing nk-mysql on Windows
-  * Usage
-    * Utilizing the MySQL toolset
-    * General Usage
+- **[Getting Started with nk-mysql](http://github.com/mmod/nodakwaeri/wiki/nk-mysql)**
+  - **[Installation](http://github.com/mmod/nodakwaeri/wiki/nk-mysql#installation)**
+    - [Installing nk-mysql on Linux](https://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-linux)
+    - [Installing nk-mysql on Windows](https://github.com/mmod/nodakwaeri/wiki/installing-nk-mysql-on-windows)
+  - **[Usage](https://github.com/mmod/nodakwaeri/wiki/nk-mysql#usage)**
     * Developing for nk-mysql
 * [Getting Started with nk-mvc](http://github.com/mmod/nodakwaeri/wiki/nk-mvc)
   * Installation
