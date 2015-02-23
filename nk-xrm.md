@@ -79,6 +79,18 @@ You're all configured now, moving on.
 
 To use the nk-xrm application:
 
+#### On Linux/Unix:
+
+```node
+path_to_application/>NODE_ENV=development node index.js
+```
+
+or if you are starting the admin application:
+
+```node
+path_to_application/>NODE_ENV=development node index.js admin
+```
+
 #### On Windows:
 
 ```node
@@ -91,18 +103,6 @@ or if you are starting the admin application:
 ```node
 path_to_application/>set NODE_ENV=development
 path_to_application/>node index.js admin
-```
-
-#### On Linux/Unix:
-
-```node
-path_to_application/>NODE_ENV=development node index.js
-```
-
-or if you are starting the admin application:
-
-```node
-path_to_application/>NODE_ENV=development node index.js admin
 ```
 
 
