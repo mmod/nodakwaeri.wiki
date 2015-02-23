@@ -4,7 +4,7 @@ This documentation is based on Debian Wheezy x86_64.
 
 Installation on Linux is rather straight-forward. Currently, I am no longer providing pre-compiled binaries for Linux since build tools are so freely accessible, and because Node-js host providers should have any tools needed for building available to their consumers.
 
-* If you'd like to help support other systems please submit a pull request.  I do not own a Mac (not unfortunately :P), do not run SunOS, and will not run x86 32-bit (typically).
+* If you'd like to help support other systems please submit a pull request.  I do not own a Mac nor run SunOS.
 
 <b>Just a note:</b> Building is not difficult what-so-ever.  Yes there may be some pre-requisites but it's really not that bad.
 
