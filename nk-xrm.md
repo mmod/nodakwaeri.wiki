@@ -150,7 +150,7 @@ Models are where we define data queries, and data properties.
 
 Members of a model file's object are considered *models*; You could essentially have numerous related models within a single model file.  From within a model, we are able to access the database object, and are typically fed a callback to make data processing implicitly asynchronous.
 
-Take a look at `path_to_application/app/controllers/account.js` to see an example.
+Take a look at `path_to_application/app/models/account.js` to see an example.
 
 
 #### Views
